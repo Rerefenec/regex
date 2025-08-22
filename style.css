@@ -1,0 +1,25 @@
+.label {
+    font-weight: bold;
+font-size: large;
+    margin-bottom: 10px;
+    background-color: rgb(242, 245, 245);
+    
+}
+
+#regex-input {
+    width: 40%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 5px solid #331616;
+    border-radius: 4px;
+    background-color: rgb(250, 237, 236);
+    font-size: large;
+    color: #d1010c;
+}
+
+
+
+
+
+
+
